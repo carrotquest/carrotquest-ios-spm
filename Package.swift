@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "CarrotSDK",
-            url: "https://github.com/carrotquest/carrotquest-ios-spm/releases/download/3.6.0/CarrotSDK.xcframework.zip",
-            checksum: "bdedd2b4cff054f00365b3f3a1c1c6051ebaceddb71fe1c5d55608e02c8c2835"
+            url: "https://github.com/carrotquest/carrotquest-ios-spm/releases/download/3.6.1/CarrotSDK.xcframework.zip",
+            checksum: "294264a6dc30620d99cc5ada23267e52823b2c4d1f237b7496a7b7bc2af5532e"
         ),
     ]
 )
